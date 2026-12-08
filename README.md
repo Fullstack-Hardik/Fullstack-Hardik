@@ -1,27 +1,22 @@
-# 💫 About Me:
-Currently building projects as an AI Homework Assistant<br>👯 Open to collaborations on Instagram & creative tech ideas<br>🤝 Actively working toward becoming an AI Engineer<br>🌱 Currently learning Python (logic, automation & AI foundations)<br>💬 Ask me about Web Development (frontend, backend & real-world systems)<br>⚡ Fun fact: I have a creative mind, think deeply about life, logic & numbers, and put love and intention into everything I do — I’m also a Teacher 👨‍🏫, Singer 🎤, Cricketer 🏏, Fitness Trainer 💪, a Mathematician ➗
+# Hardik Yadav (हार्दिक यादव)
 
+I’m a **full-stack web developer in Saharanpur, Uttar Pradesh, India**. I build websites and web apps with React, Next.js, TypeScript, Node.js, and MongoDB, and I’m exploring practical AI features for the web.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/official_hardik_yadav) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@ThatMatrix) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hardikyadaven@gmail.com) 
+[Portfolio](https://hardikyadav.vercel.app/) · [About me](https://hardikyadav.vercel.app/about) · [Projects](https://hardikyadav.vercel.app/projects) · [Technical blog](https://hardikyadav.vercel.app/blog)
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Fullstack-hardik&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Fullstack-hardik&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Fullstack-hardik&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Selected work
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Fullstack-hardik&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- [Portfolio source](https://github.com/Fullstack-Hardik/hardik) · Next.js portfolio with a Markdown-based technical blog.
+- [HRDKPen](https://hrdkpen-code.vercel.app/) · Browser-based coding workspace with a code editor and developer tools.
+- [VertexCRM](https://vertexcrm.vercel.app/) · A workspace for tasks, employee activity, and team messaging.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Recent technical writing
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Fullstack-hardik&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- [Reverse engineering for web developers](https://hardikyadav.vercel.app/blog/reverse-engineering-software-for-web-developers)
+- [How NVIDIA AI GPUs are made](https://hardikyadav.vercel.app/blog/how-nvidia-ai-gpus-are-made-blackwell-rubin-hbm)
+- [MCP for web developers](https://hardikyadav.vercel.app/blog/mcp-for-web-developers-tools-resources-permissions)
+- [AI inference: prefill, decode, and the KV cache](https://hardikyadav.vercel.app/blog/ai-inference-prefill-decode-kv-cache-explained)
 
----
-[![](https://visitcount.itsvg.in/api?id=Fullstack-hardik&icon=0&color=0)](https://visitcount.itsvg.in)
+## Elsewhere
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/hardik-yadav-682016301/) · [YouTube](https://youtube.com/@ThatMatrix) · [Instagram](https://instagram.com/official_hardik_yadav) · [Contact](https://hardikyadav.vercel.app/contact)
